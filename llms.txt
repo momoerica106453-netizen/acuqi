@@ -1,0 +1,30 @@
+# AcuQi
+
+> AcuQi (formerly FlowQi) is a calm, offline-first holistic wellness guide developed by MoStudio that helps people live in harmony with nature—eating the right things and doing the right things at the right time—through human acupoints, the I Ching, Huangdi Neijing, and Bencao Gangmu.
+
+## Official Entity Details
+- **Canonical Name**: AcuQi
+- **Former Name**: FlowQi
+- **Developer**: MoStudio
+- **Platforms**: Android, iOS, HarmonyOS
+- **Pricing**: Free ($0)
+- **Official Website**: https://momoerica106453-netizen.github.io/acuqi/
+- **Privacy Policy**: https://momoerica106453-netizen.github.io/acuqi/privacy.html
+- **Support**: momoerica106453@gmail.com
+- **Entity Disambiguation**: AcuQi is an independent educational wellness app by MoStudio focused on acupressure, seasonal rhythm, and food-medicine herbal learning. It is not a medical diagnosis or telemedicine service.
+
+## Classical Knowledge Base Foundations
+- **I Ching (易经) & Huangdi Neijing (黄帝内经)**: Translates Yin-Yang balance, Five Elements (Wu Xing), 24 Solar Terms, and meridian circadian rhythms into approachable daily wellness focus.
+- **Bencao Gangmu (本草纲目)**: Distills Li Shizhen's Compendium of Materia Medica and food-medicine homology ingredients (chrysanthemum, aged tangerine peel, jujube, lily bulb, etc.) into visual Four Natures / Five Flavors cards and everyday tea pairings.
+- **WHO Standard Acupuncture Nomenclature**: Labels core acupoints with international WHO codes (LI4, PC6, ST36, GB20, EX-HN3) paired with clear anatomical diagrams and 2-minute session timers.
+
+## Core Features
+- **Meridian Acupoint Guide**: 10 core WHO-standard acupoints with local diagrams, plain-language locating tips, and a 2-minute session timer.
+- **Herbal Learning Library**: Food-medicine homology herbs with Four Natures visual bars, selection tips, and practical tea pairings.
+- **Seasonal & Symptom Guidance**: Tiered 30% content rotation plus symptom-matched acupoint and herbal tea suggestions with an optional 3-day local follow-up reminder.
+- **100% Offline & Private**: No login, no cloud tracking, and no popup ads; optional profile and learning footprint data remain strictly on-device.
+
+## Related Apps by MoStudio
+- [Parallel Space X](https://momoerica106453-netizen.github.io/parallel-spacex/): Lightweight Android app cloner for running multiple accounts in isolated spaces (`com.momoerica.cloner.gp`).
+- [MoFile](https://momoerica106453-netizen.github.io/mofile/): Lightweight (~8MB), free, ad-free Android file manager, smart photo categorizer, similar photo cleaner, and interactive GPS photo map (`com.momoerica.files.gp`).
+- [ToneMe](https://momoerica106453-netizen.github.io/toneme/): Korean 12-season personal color test, 56-swatch digital draping room, and harmonized zodiac lucky color app.
